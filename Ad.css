@@ -1,0 +1,77 @@
+body {
+	background-color: gray;
+
+	background: fixed;
+	margin: 0;
+	padding: 0;
+
+
+}
+ul {
+	list-style-type: none;
+	background-color: gold;
+	color: white;
+}
+ul li {
+	display: inline-block;
+	padding: 15px;
+	font-size: 30px;
+	font-family: cursive;
+}
+ul li:hover {
+	background-color: gold;
+	color: white;
+}
+.us {
+	display: none;
+}
+.us2 {
+	display: none;
+}
+ul li:hover .us2 {
+	display: block;
+	position: absolute;
+	margin: -15px;
+	margin-top: 16px;
+}
+.us2 ul li {
+	display: block;
+}
+.us2 ul {
+	margin: 0;
+	padding: 0;
+}
+ul li:hover .us {
+	display: block;
+	position: absolute;
+	margin: -15px;
+	margin-top: 16px;
+}
+.us ul {
+	margin: 0;
+	padding: 0;
+}
+.us ul li {
+	display: block;
+}
+.m1	{
+	display: none;
+}
+.us ul li:hover .m1 {
+	display: block;
+	position: absolute;
+	margin-left: 100px;
+	margin-top: -48px;
+}
+.ms {
+	width: 100px;
+	height: 150px;
+	color: aqua;
+}
+.ds {
+	width: 200px;
+	margin: 30px;
+	
+	position: relative;
+	box-shadow: 0 20px 9px transparent;
+}
